@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0A0A0A;
+    color: #F4F4F0;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    border: none;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-block bg-brand-magenta text-brand-white font-display font-bold uppercase tracking-widest px-8 py-4 text-sm transition-all duration-300 hover:bg-brand-white hover:text-brand-black active:scale-95 cursor-pointer;
+  }
+
+  .btn-outline {
+    @apply inline-block border-2 border-brand-white text-brand-white font-display font-bold uppercase tracking-widest px-8 py-4 text-sm transition-all duration-300 hover:bg-brand-white hover:text-brand-black active:scale-95 cursor-pointer;
+  }
+
+  .btn-cyan {
+    @apply inline-block bg-brand-cyan text-brand-black font-display font-bold uppercase tracking-widest px-8 py-4 text-sm transition-all duration-300 hover:bg-brand-white hover:text-brand-black active:scale-95 cursor-pointer;
+  }
+
+  .section-label {
+    @apply text-xs font-display font-bold uppercase tracking-[0.3em] text-brand-cyan;
+  }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #E0185A 0%, #00C8D4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .card-dark {
+    @apply bg-[#111111] border border-white/10;
+  }
+}
+
+@layer utilities {
+  .glow-magenta {
+    box-shadow: 0 0 40px rgba(224, 24, 90, 0.4), 0 0 80px rgba(224, 24, 90, 0.15);
+  }
+
+  .glow-cyan {
+    box-shadow: 0 0 40px rgba(0, 200, 212, 0.4), 0 0 80px rgba(0, 200, 212, 0.15);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #E0185A;
+  border-radius: 2px;
+}
